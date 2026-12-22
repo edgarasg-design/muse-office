@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
+  "versionCode": 9,
+  "versionName": "1.8",
   "apkUrl": "https://edgarasg-design.github.io/muse-office/muse-office.apk",
-  "notes": "Muse Office 1.7: talismanai iškirpti iš tavo foto (ne piešti) — ikona ir animacija viduje. Plius 10 naujų talismanų avatarų kiekvienam darbuotojui (apsipirkimas, kelionė, mada, telefonas, pristatymas, muzika, filmavimas, siuntinys, lagaminas, ausinės) — pasirink naujos paskyros lange arba Redaguoti."
+  "notes": "Muse Office 1.8: pataisytas talismanų iškirpimas — galvos nebeskeltos. Trijulė dabar vienas vientisas iškirptas vaizdas ir animuojasi visa kartu (linguoja, siūbuoja, pašokinėja), ikona iš to paties švaraus vaizdo. Avatarų talismanai taip pat perkirpti švariai."
 }
