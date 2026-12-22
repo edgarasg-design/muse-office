@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
+  "versionCode": 6,
+  "versionName": "1.5",
   "apkUrl": "https://edgarasg-design.github.io/muse-office/muse-office.apk",
-  "notes": "Muse Office 1.4: Nustatymuose temų perjungiklis — Slyvinė, Mėtų ir nauja Kreminė tema kaip vaizdo įraše (kreminis fonas, baltos kortelės, juoda apatinė navigacija). Filtro piliulės, braukiama paskyros kortelė, tikras muse.ai ping, RAM ir dydžiai Monitoriuje, naujos paskyros lapas."
+  "notes": "Muse Office 1.5: nauja programėlės ikona kaip originale — tamsiai mėlynas kvadratas su švytinčiomis mėlynomis bangomis. Pataisyta pagrindinio ekrano antraštė (avatarai nebedengia pavadinimo), apatinė navigacija sulygiuota, turinys nebeslepia po navigacija, pataisyta „atidarymų“ gramatika."
 }
