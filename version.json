@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
+  "versionCode": 10,
+  "versionName": "1.9",
   "apkUrl": "https://edgarasg-design.github.io/muse-office/muse-office.apk",
-  "notes": "Muse Office 1.8: pataisytas talismanų iškirpimas — galvos nebeskeltos. Trijulė dabar vienas vientisas iškirptas vaizdas ir animuojasi visa kartu (linguoja, siūbuoja, pašokinėja), ikona iš to paties švaraus vaizdo. Avatarų talismanai taip pat perkirpti švariai."
+  "notes": "Muse Office 1.9: darbuotojų profiliai kaip muse4ai — handle (@bubble), tapatybė, soul, atmintis ir skillai kiekvienam darbuotojui. Užduotys su kodais (B-0001), istorija su rezultatais ir statistika, brief generatorius (paruoštas tekstas įklijuoti į paskyrą), profilio eksportas/importas JSON. Viskas saugoma tik telefone; į paskyras automatiškai nesiunčiama."
 }
