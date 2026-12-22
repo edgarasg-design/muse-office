@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
+  "versionCode": 7,
+  "versionName": "1.6",
   "apkUrl": "https://edgarasg-design.github.io/muse-office/muse-office.apk",
-  "notes": "Muse Office 1.5: nauja programėlės ikona kaip originale — tamsiai mėlynas kvadratas su švytinčiomis mėlynomis bangomis. Pataisyta pagrindinio ekrano antraštė (avatarai nebedengia pavadinimo), apatinė navigacija sulygiuota, turinys nebeslepia po navigacija, pataisyta „atidarymų“ gramatika."
+  "notes": "Muse Office 1.6: nauja programėlės ikona — trys kreminiai pliušiniai talismanai su apsiaustais (mėlynas, oranžinis, žalias su skydu). Programėlės viduje talismanai animuoti: linguoja, vidurinis mojuoja, mirksi akys — pagrindiniame ekrane, Pixel Office kortelėje ir Nustatymuose."
 }
