@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
+  "versionCode": 5,
+  "versionName": "1.4",
   "apkUrl": "https://edgarasg-design.github.io/muse-office/muse-office.apk",
-  "notes": "Muse Office 1.3: Pixel Office ekranas priderintas prie bendros temos — slyvinis/mėtų fonas, rožinis akcentas, oranžinis antraštės gradientas, teminės kortelės ir burbulai abiejose temose."
+  "notes": "Muse Office 1.4: Nustatymuose temų perjungiklis — Slyvinė, Mėtų ir nauja Kreminė tema kaip vaizdo įraše (kreminis fonas, baltos kortelės, juoda apatinė navigacija). Filtro piliulės, braukiama paskyros kortelė, tikras muse.ai ping, RAM ir dydžiai Monitoriuje, naujos paskyros lapas."
 }
